@@ -1,4 +1,4 @@
-<h1 align="center">Hi there 👋, I'm Kankatala Dinesh</h1>
+<h1 align="center">Hi there 👋, I'm Kankatala Dinesh Veera</h1>
 <h3 align="center">💻 Web Developer | 🔐 Cybersecurity Enthusiast | 🚀 CSE Student</h3>
 
 <p align="center">
@@ -23,9 +23,9 @@
 ## 🚀 About Me
 
 ```yaml
-name: Kankatala Dinesh
-role: Computer Science Engineering Student
-focus: Full-Stack Web Development
+name: Kankatala Dinesh Veera
+role: Computer Science Engineering  Student
+focus: Full-Stack Web Development and Cyber Security
 interest: Cybersecurity & Ethical Hacking
 currently_learning: [Data Structures & Algorithms, Web Application Security]
 goal: Become a strong Software Developer with Cybersecurity expertise
